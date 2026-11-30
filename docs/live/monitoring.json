@@ -1,16 +1,16 @@
 {
- "updated_utc": "2026-11-29T13:22:41+00:00",
+ "updated_utc": "2026-11-30T15:25:31+00:00",
  "overall": "warning",
  "checks": [
   {
    "name": "Forecast published on time",
    "status": "warning",
-   "detail": "0 of 9 forecasts were issued before their prices."
+   "detail": "0 of 10 forecasts were issued before their prices."
   },
   {
    "name": "Weather inputs match the archive",
    "status": "ok",
-   "detail": "54 stored values compared; all equal to the archive within rounding."
+   "detail": "60 stored values compared; all equal to the archive within rounding."
   },
   {
    "name": "Market inside the range seen in training",
@@ -20,7 +20,7 @@
  ],
  "rolling": null,
  "position_in_history": {
-  "price level": 1.0,
-  "price spread": 0.7926940639269406
+  "price level": 0.9990867579908675,
+  "price spread": 0.7917808219178082
  }
 }
