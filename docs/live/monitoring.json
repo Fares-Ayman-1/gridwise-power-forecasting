@@ -1,16 +1,16 @@
 {
- "updated_utc": "2026-12-01T22:37:28+00:00",
+ "updated_utc": "2026-12-02T00:29:54+00:00",
  "overall": "warning",
  "checks": [
   {
    "name": "Forecast published on time",
    "status": "warning",
-   "detail": "0 of 11 forecasts were issued before their prices."
+   "detail": "1 of 12 forecasts were issued before their prices."
   },
   {
    "name": "Weather inputs match the archive",
    "status": "ok",
-   "detail": "66 stored values compared; all equal to the archive within rounding."
+   "detail": "72 stored values compared; all equal to the archive within rounding."
   },
   {
    "name": "Market inside the range seen in training",
