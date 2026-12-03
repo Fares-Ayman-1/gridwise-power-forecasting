@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-12-02T00:29:53+00:00",
- "days_scored": 0,
- "first_day": null,
- "last_day": null,
+ "updated_utc": "2026-12-03T03:48:34+00:00",
+ "days_scored": 1,
+ "first_day": "2026-12-03",
+ "last_day": "2026-12-03",
  "flagged_not_scored": [
   "2026-11-22",
   "2026-11-23",
@@ -16,5 +16,34 @@
   "2026-12-01",
   "2026-12-02"
  ],
- "attribution": "Prices: Bundesnetzagentur | SMARD.de (CC BY 4.0). Weather: Open-Meteo.com (CC BY 4.0)."
+ "attribution": "Prices: Bundesnetzagentur | SMARD.de (CC BY 4.0). Weather: Open-Meteo.com (CC BY 4.0).",
+ "mae": 230.51916666666668,
+ "crps": 191.43357005208335,
+ "coverage_80": 0.3333333333333333,
+ "coverage_90": 0.375,
+ "profit_eur_per_day": {
+  "perfect": 1370.7276936170215,
+  "profile": 1268.4240849253058,
+  "mean": 1219.6438,
+  "cvar": 1218.405134
+ },
+ "share_of_perfect": {
+  "perfect": 1.0,
+  "profile": 0.9253654761860388,
+  "mean": 0.8897783313778777,
+  "cvar": 0.8888746756001706
+ },
+ "daily": [
+  {
+   "day": "2026-12-03",
+   "mae": 230.52,
+   "crps": 191.43,
+   "profit_eur": {
+    "perfect": 1370.73,
+    "profile": 1268.42,
+    "mean": 1219.64,
+    "cvar": 1218.41
+   }
+  }
+ ]
 }
