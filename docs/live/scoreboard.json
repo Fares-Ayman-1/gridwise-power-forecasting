@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-06T13:28:33+00:00",
+ "updated_utc": "2026-12-07T15:16:57+00:00",
  "days_scored": 3,
  "first_day": "2026-12-03",
  "last_day": "2026-12-05",
@@ -16,7 +16,8 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "attribution": "Prices: Bundesnetzagentur | SMARD.de (CC BY 4.0). Weather: Open-Meteo.com (CC BY 4.0).",
  "mae": 114.57638888888889,
