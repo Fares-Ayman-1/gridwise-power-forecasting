@@ -1,16 +1,16 @@
 {
- "updated_utc": "2026-12-07T15:16:57+00:00",
+ "updated_utc": "2026-12-08T15:29:43+00:00",
  "overall": "warning",
  "checks": [
   {
    "name": "Forecast published on time",
    "status": "warning",
-   "detail": "3 of 17 forecasts were issued before their prices."
+   "detail": "3 of 18 forecasts were issued before their prices."
   },
   {
    "name": "Weather inputs match the archive",
    "status": "warning",
-   "detail": "102 stored values compared; largest relative difference 16.82%."
+   "detail": "108 stored values compared; largest relative difference 16.82%."
   },
   {
    "name": "Ranges hold as often as they should",
@@ -31,7 +31,7 @@
   "coverage_90": 0.6111111111111112
  },
  "position_in_history": {
-  "price level": 0.9926940639269406,
-  "price spread": 0.9406392694063926
+  "price level": 0.9917808219178083,
+  "price spread": 0.9442922374429223
  }
 }
