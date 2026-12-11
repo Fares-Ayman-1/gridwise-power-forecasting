@@ -1,16 +1,16 @@
 {
- "updated_utc": "2026-12-10T19:40:20+00:00",
+ "updated_utc": "2026-12-11T00:26:53+00:00",
  "overall": "warning",
  "checks": [
   {
    "name": "Forecast published on time",
    "status": "warning",
-   "detail": "3 of 20 forecasts were issued before their prices."
+   "detail": "4 of 21 forecasts were issued before their prices."
   },
   {
    "name": "Weather inputs match the archive",
    "status": "warning",
-   "detail": "120 stored values compared; largest relative difference 16.82%."
+   "detail": "126 stored values compared; largest relative difference 16.82%."
   },
   {
    "name": "Ranges hold as often as they should",
