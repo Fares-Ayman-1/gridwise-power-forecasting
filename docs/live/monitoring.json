@@ -1,21 +1,21 @@
 {
- "updated_utc": "2026-12-11T00:26:53+00:00",
+ "updated_utc": "2026-12-12T00:40:58+00:00",
  "overall": "warning",
  "checks": [
   {
    "name": "Forecast published on time",
    "status": "warning",
-   "detail": "4 of 21 forecasts were issued before their prices."
+   "detail": "5 of 22 forecasts were issued before their prices."
   },
   {
    "name": "Weather inputs match the archive",
    "status": "warning",
-   "detail": "126 stored values compared; largest relative difference 16.82%."
+   "detail": "132 stored values compared; largest relative difference 16.82%."
   },
   {
    "name": "Ranges hold as often as they should",
    "status": "ok",
-   "detail": "Only 3 scored days; at least 14 are needed to judge."
+   "detail": "Only 4 scored days; at least 14 are needed to judge."
   },
   {
    "name": "Market inside the range seen in training",
@@ -24,14 +24,14 @@
   }
  ],
  "rolling": {
-  "days": 3,
-  "mae": 114.57638888888889,
-  "crps": 90.41753472222223,
-  "coverage_80": 0.5416666666666666,
-  "coverage_90": 0.6111111111111112
+  "days": 4,
+  "mae": 90.97281249999999,
+  "crps": 71.41883619791668,
+  "coverage_80": 0.59375,
+  "coverage_90": 0.6979166666666666
  },
  "position_in_history": {
-  "price level": 0.9899543378995433,
-  "price spread": 0.94337899543379
+  "price level": 0.9881278538812786,
+  "price spread": 0.9406392694063926
  }
 }
