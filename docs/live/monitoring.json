@@ -1,26 +1,26 @@
 {
- "updated_utc": "2026-12-24T11:29:17+00:00",
+ "updated_utc": "2026-12-25T11:32:05+00:00",
  "overall": "warning",
  "checks": [
   {
    "name": "Forecast published on time",
    "status": "warning",
-   "detail": "17 of 34 forecasts were issued before their prices."
+   "detail": "18 of 35 forecasts were issued before their prices."
   },
   {
    "name": "Weather inputs match the archive",
    "status": "warning",
-   "detail": "204 stored values compared; largest relative difference 16.82%."
+   "detail": "210 stored values compared; largest relative difference 16.82%."
   },
   {
    "name": "Ranges hold as often as they should",
    "status": "warning",
-   "detail": "90% range held 79% of the time over the last 16 days."
+   "detail": "90% range held 80% of the time over the last 17 days."
   },
   {
    "name": "Error in line with the backtest",
    "status": "warning",
-   "detail": "Recent error 36.8 EUR/MWh; backtest 15.5."
+   "detail": "Recent error 35.3 EUR/MWh; backtest 15.5."
   },
   {
    "name": "Market inside the range seen in training",
@@ -29,11 +29,11 @@
   }
  ],
  "rolling": {
-  "days": 16,
-  "mae": 36.782734375,
-  "crps": 28.38432387695313,
-  "coverage_80": 0.6744791666666666,
-  "coverage_90": 0.7890625
+  "days": 17,
+  "mae": 35.34789215686274,
+  "crps": 27.19098174019608,
+  "coverage_80": 0.6936274509803921,
+  "coverage_90": 0.8014705882352942
  },
  "position_in_history": {
   "price level": 0.9844748858447488,
